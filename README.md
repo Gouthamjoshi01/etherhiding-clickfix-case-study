@@ -139,3 +139,9 @@ The Windows Run dialog opened purely to illustrate step 1 of the attack for docu
 ---
 
 *Domain and full IOCs redacted responsibly while the compromise remains unresolved. A complete, unredacted version exists for verification purposes and can be shared privately (e.g. with a prospective employer) on request.*
+
+---
+
+## License
+
+Documentation and analysis in this repository are distributed under the [MIT License](LICENSE).
